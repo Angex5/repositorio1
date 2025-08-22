@@ -11,7 +11,7 @@ import java.util.Scanner;
 public class clase2 {
     public static void main(String[] args)
     {
-    int n1,n2,suma;
+    int n1,n2,n3,suma;
     Scanner lectura = new Scanner(System.in);
             
             System.out.println("ingresar numero 1 :");
@@ -19,8 +19,11 @@ public class clase2 {
                     
             System.out.println("ingresar numero 2 :");
             n2=lectura.nextInt();      
+            
+             System.out.println("ingresar numero 3 :");
+            n3=lectura.nextInt();  
                     
-    suma= n1 + n2 ;
+    suma= n1 + n2 +n3 ;
         System.out.println("la suma es :" +suma);
     }
 }
